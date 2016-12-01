@@ -3,8 +3,8 @@ You need to tell the linkage how Underworld materials correspond to Badlands lay
 Most Badlands models will only use two layers: air and sediment. The default `material_map` looks like:
 
     material_map = [
-        0,  # air layer
-        1,  # sediment layer
+        [0],  # air layer
+        [1],  # sediment layer
     ]
 
 Using this map, air is mapped to Underworld material index 0, and sediment is mapped to Underworld material index 1. 
@@ -12,7 +12,7 @@ Using this map, air is mapped to Underworld material index 0, and sediment is ma
 You can specify multiple Underworld material indices to map to a Badlands layer. For example, if you had 'heavy' material as index 2 and 'light' material as index 3, you might write:
 
     material_map = [
-        0,  # air layer
+        [0],  # air layer
         [2, 3]  # sediment layer
     ]
 
@@ -27,7 +27,7 @@ Badlands will erode and deposit material. When it erodes, it replaces material w
 So for the following example:
 
     material_map = [
-        0,  # air layer
+        [0],  # air layer
         [2, 3]  # sediment layer
     ]
 
